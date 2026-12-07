@@ -86,12 +86,6 @@ A multipurpose bot focused on server utilities, automation, moderation, and mana
 
 <div align="center">
 
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Bipin056&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071426&title_color=00D7EE&icon_color=00B9D2" />
-
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bipin056&layout=compact&theme=tokyonight&hide_border=true&bg_color=071426&title_color=00D7EE" />
-
-  <br/>
-
   <img width="95%" src="https://streak-stats.demolab.com?user=Bipin056&theme=tokyonight&hide_border=true&background=071426&ring=00D7EE&fire=00B9D2&currStreakLabel=00D7EE" />
 
 </div>
