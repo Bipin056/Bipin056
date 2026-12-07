@@ -33,21 +33,44 @@ Hey! I'm Bipin, a BCA student passionate about technology, data, and software de
   <img src="https://skillicons.dev/icons?i=python,javascript,nodejs,postgresql,git,github,vscode&theme=dark" />
 </div>
 
-### ◈ Featured Project
+
+### 🚀 Featured Project
 
 <div align="center">
 
   <a href="https://github.com/Bipin056/Swarika-Muisc-Bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bipin056&repo=Swarika-Muisc-Bot&theme=tokyonight&hide_border=true" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:087F93,100:071426&height=100&section=header&text=SWARIKA&fontSize=38&fontColor=00D7EE&animation=fadeIn&fontAlignY=50" width="100%" />
+  </a>
+
+  <h3>🎵 Swarika — Discord Music Bot</h3>
+
+  <p>
+    A feature-rich Discord music bot built for seamless music streaming,
+    powerful server controls, and an interactive user experience.
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Node.js-22+-339933?style=flat-square&logo=node.js&logoColor=white" />
+    <img src="https://img.shields.io/badge/discord.js-v14-5865F2?style=flat-square&logo=discord&logoColor=white" />
+    <img src="https://img.shields.io/badge/Lavalink-v4-00B9D2?style=flat-square" />
+  </p>
+
+  <p>
+    🎧 Music Playback & Playlists · 💎 Premium System<br/>
+    🛡️ Staff Management · ⚙️ Interactive Controls · 🌐 Web Dashboard (Beta)
+  </p>
+
+  <a href="https://github.com/Bipin056/Swarika-Muisc-Bot">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-00B9D2?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
 </div>
 
-**Swarika — Discord Music Bot**
+---
 
-A feature-rich Discord music bot built with Node.js and discord.js, featuring Lavalink audio playback, interactive controls, playlists, premium systems, staff management, and a web dashboard (beta).
+**🔨 Currently Building**
 
-**Currently Working On:** A multipurpose Discord bot with more server utilities and features.
+A multipurpose Discord bot focused on server utilities, automation, moderation, and management features.
 
 ### ✧ GitHub Activity
 
